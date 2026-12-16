@@ -1288,6 +1288,20 @@
     "tem_link_individual": true
   },
   {
+    "titulo": "Consolador",
+    "artista": "Damares",
+    "categoria": "Louvores Gospel",
+    "afinacoes": [
+      "Sib",
+      "Dó",
+      "Mib",
+      "Clave de Fá"
+    ],
+    "total_arquivos": 13,
+    "url_loja": "https://rubsax-partituras.catalog.yampi.io/partituras-gospel?sort_by=relevance",
+    "tem_link_individual": false
+  },
+  {
     "titulo": "Creio que Tu És a Cura",
     "artista": "Gabriela Rocha",
     "categoria": "Louvores Gospel",
@@ -1328,6 +1342,20 @@
     "total_arquivos": 20,
     "url_loja": "https://www.rubsax.com.br/partitura-de-volta-a-inocencia-quatro-por-um/p",
     "tem_link_individual": true
+  },
+  {
+    "titulo": "Descansarei",
+    "artista": "Etiene Pires",
+    "categoria": "Louvores Gospel",
+    "afinacoes": [
+      "Sib",
+      "Dó",
+      "Mib",
+      "Clave de Fá"
+    ],
+    "total_arquivos": 13,
+    "url_loja": "https://rubsax-partituras.catalog.yampi.io/partituras-gospel?sort_by=relevance",
+    "tem_link_individual": false
   },
   {
     "titulo": "Deserto",
@@ -2056,6 +2084,20 @@
     "total_arquivos": 18,
     "url_loja": "https://www.rubsax.com.br/partitura-primeira-essencia-anderson-freire/p",
     "tem_link_individual": true
+  },
+  {
+    "titulo": "Quão Grande é o Meu Deus",
+    "artista": "Soraya Moraes",
+    "categoria": "Louvores Gospel",
+    "afinacoes": [
+      "Sib",
+      "Dó",
+      "Mib",
+      "Clave de Fá"
+    ],
+    "total_arquivos": 13,
+    "url_loja": "https://rubsax-partituras.catalog.yampi.io/partituras-gospel?sort_by=relevance",
+    "tem_link_individual": false
   },
   {
     "titulo": "Quase Morri",
